@@ -18,14 +18,6 @@ class Student_Result{
         System.out.println("Marks in social subject "+S);
         System.out.println("***************************************************");
 
-
-
-
-
-
-
-
-
         System.out.println("Total marks are "+Total);
 
         float Percent = (Total / 500)* 100;
