@@ -22,6 +22,10 @@
 import java.util.*;
 class M { 
     public static void main(String[] a) {
+        
     var s = new Scanner(System.in);
-    System.out.println("Addition = "+(s.nextInt() + s.nextInt()));
-}}   
+    System.out.println("Addition = " + (s.nextInt() + s.nextInt()));
+    s.close();
+
+}  
+    }   
