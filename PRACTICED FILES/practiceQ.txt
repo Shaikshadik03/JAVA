@@ -1,0 +1,25 @@
+Print Hello World and your name
+Add two numbers using Scanner
+Area and perimeter of a rectangle
+Celsius to Fahrenheit
+Positive, negative or zero
+Largest of 3 numbers
+Check vowel or consonant
+Day name using switch
+Even numbers from 1 to 100
+Sum of digits
+Armstrong number check
+Prime numbers between 1 and 50
+Number pyramid pattern
+Reverse an array
+Search an element in an array
+Add two matrices
+Reverse a string
+Palindrome string check
+Count words in a sentence
+Compare strings with == and .equals()
+BankAccount class with deposit and withdraw
+Constructor overloading
+Inheritance: Animal → Dog
+Method overriding with super
+Handle divide by zero using try-catch
