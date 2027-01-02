@@ -12,6 +12,8 @@ class Area{
         area = pi * r * r ;
         System.out.println("Area Of Circle : " + area);
 
+
+        sc.close();
         
     }
 }
